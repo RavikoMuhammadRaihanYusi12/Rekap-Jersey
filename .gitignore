@@ -1,0 +1,17 @@
+# dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# builds
+build/bin/
+build/windows/
+*.exe
+*.dll
+*.syso
+
+# misc
+frontend/tsconfig.tsbuildinfo
+*.log
+.env
+.env.local
